@@ -1,0 +1,41 @@
+=== Salwa Movies 8.1 (211) | FORMOVIE C045RGN | Android 14 | session start 2026-12-16 02:07:34 ===
+t+0.0s update: check scheduled in 8s
+t+0.0s log upload: token set
+t+0.2s webview open: library live=1
+t+0.2s lifecycle: onResume state=IDLE
+t+0.4s update: check skipped (resume, last 169s ago)
+t+0.9s catalog row cached أحدث الأفلام read 35ms paint 37ms
+t+0.9s catalog from cache 75ms since section shown (app +78ms, أحدث الأفلام, age 109s)
+t+0.9s catalog refresh queued 0, running 1
+t+1.0s catalog row cached أجنبي read 39ms paint 34ms
+t+1.0s catalog refresh queued 0, running 2
+t+1.0s catalog row cached عربي read 34ms paint 18ms
+t+1.0s catalog refresh queued 1, running 2
+t+1.1s catalog row cached كرتون read 34ms paint 31ms
+t+1.1s catalog refresh queued 2, running 2
+t+1.1s catalog row cached مدبلج read 29ms paint 18ms
+t+1.2s catalog refresh queued 3, running 2
+t+1.4s webview stall 514ms (during catalog refresh)
+t+1.6s nav probe: ready=complete elements=58 href=https://cimafu.live/home/?v=211 webview=library
+t+1.6s nav frame probe: depth=0 salwaNavState=missing salwaNavRestore=missing bundle=none ready=complete elements=58 webview=library
+t+3.5s fetch slow 200 2357ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies
+t+3.7s catalog refreshed in 2724ms (أجنبي)
+t+3.8s fetch slow 200 2668ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+4.0s catalog refreshed in 3134ms (أحدث الأفلام)
+t+4.1s fetch slow 200 3246ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+4.2s catalog refreshed in 3164ms (عربي)
+t+4.5s catalog refreshed in 3421ms (كرتون)
+t+4.7s catalog refreshed in 3529ms (مدبلج)
+t+4.7s catalog cached pass done: rows=5 cards=90
+t+7.2s warm skipped (series)
+t+8.0s update: check skipped (start, last 176s ago)
+t+30.0s update: check start (settings) https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+30.0s updater: checking https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+30.1s lifecycle: onPause finishing=false state=IDLE
+t+30.1s updater: checking https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+30.6s lifecycle: onStop finishing=false
+t+31.6s updater: found SalwaMovies-8.3.apk (V8.3) (8.3)
+t+31.6s updater: found SalwaMovies-8.3.apk (V8.3) (8.3)
+t+31.6s update: found SalwaMovies-8.3.apk (V8.3) (8.3)
+t+34.2s update: downloaded SalwaMovies-8.3.apk (V8.3) 3791584
+t+34.2s update: prompt shown SalwaMovies-8.3.apk (V8.3)
