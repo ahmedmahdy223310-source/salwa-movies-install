@@ -1,6 +1,6 @@
 Salwa Movies Android 8.3
 device: FORMOVIE C045RGN / Android 14
-uploaded: 2026-12-16 02:09:13
+uploaded: 2026-12-16 02:09:24
 ----
 ---- nav capture (full) ----
 {"depth":1,"frames":"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films","href":"https://cimafu.live/home/library.html?route=home&type=films","title":"","y":0,"elements":53,"ready":"complete","tag":"BUTTON","id":"","cls":"","text":"الحلقة 1","anchor":"https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe","data":"episode=1","pcls":"episode-list","nav":"{\"section\":\"\",\"card\":\"https://wyn.ahwaktv.net/watch.php?vid=1e7221f82\",\"y\":0}"}
@@ -106,3 +106,32 @@ t+41.4s webview destroyed: probe live=1
 t+41.4s native hls: 1 playlist(s)
 t+42.5s playing https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=OrMDio9OYStThzBvSv8wFtn4vIz9xxBZJ4nHplr3IdQ&s=1797376147&e=7200&f=95694&srv=serve...
 t+42.5s native request: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online referer=none cookie=none ua=browser
+t+44.6s log upload: no salwa-logs repo (404 Not Found), trying an existing repo
+t+44.9s log upload: cannot create repo (403 Resource not accessible by personal access token)
+t+45.4s resume: start from 0
+t+45.4s native playing 720p 1222607 https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=OrMDio9OYStThzBvSv8wFtn4vIz9xxBZJ4nHplr3IdQ&s=1797376147&e=72...
+t+45.4s log upload: using existing repo ahmedmahdy223310-source/salwa-movies-install
+t+46.6s stream 200 application/vnd.apple.mpegurl https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=OrMDio9OYStThzBvSv8wFtn4vIz9xxBZJ4nHplr3IdQ&s=1797376...
+t+46.6s candidate accepted: manifest proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+46.6s manifest accepted while SCANNING_SERVERS: moving to LOADING
+t+46.6s player state: SCANNING_SERVERS -> LOADING
+t+46.6s first-frame budget armed (15000ms) for source #1
+t+46.6s probe (budget armed #1): no page to probe
+t+47.1s log upload: ok (periodic 7580)
+t+47.2s player state: LOADING -> PLAYING
+t+47.2s views at first frame: [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+47.2s cancel ignored: frame already delivered (slow first frame)
+t+47.2s stage: first frame, loader hidden at 12285ms
+t+47.2s first frame gap: 1811ms after native start
+t+52.1s back from player
+t+52.1s player teardown: back live=1 state=PLAYING [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+52.1s webviews live=1 on exit [library]
+t+52.1s player state: PLAYING -> CLOSING
+t+52.3s release (teardown): players live=0 surface=none focus=held
+t+52.3s players live=0 after release (teardown) focus=free surface=none
+t+52.3s player teardown: everything cleared
+t+52.3s player views after exit: 0 state=IDLE
+t+52.3s webviews live=1 after destroy [library]
+t+52.3s play session cleared (back): candidates=11 source=#0 last-url=cleared
+t+52.3s players created=1 released=1
+t+52.3s library silence: media=0 paused=0 playing=0 refused=0 (back)
