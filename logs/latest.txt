@@ -1,0 +1,2 @@
+salwa log channel ready 2026-12-15T22:19:47Z
+(the app overwrites this file on every exit and on ارفع اللوج)
