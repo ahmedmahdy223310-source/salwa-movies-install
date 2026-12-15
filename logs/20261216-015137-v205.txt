@@ -1,0 +1,155 @@
+Salwa Movies Android 7.5
+device: FORMOVIE C045RGN / Android 14
+uploaded: 2026-12-16 01:51:36
+----
+=== Salwa Movies 7.5 (205) | FORMOVIE C045RGN | Android 14 | session start 2026-12-16 01:50:55 ===
+t+0.0s update: check scheduled in 8s
+t+0.0s log upload: token set
+t+0.7s webview open: library live=1
+t+0.7s lifecycle: onResume state=IDLE
+t+2.7s catalog row cached أحدث الأفلام read 35ms paint 56ms
+t+2.7s catalog from cache 103ms since section shown (app +120ms, أحدث الأفلام, age 111s)
+t+2.7s catalog refresh queued 0, running 1
+t+2.7s catalog row cached أجنبي read 38ms paint 21ms
+t+2.7s catalog refresh queued 0, running 2
+t+2.8s catalog row cached عربي read 34ms paint 30ms
+t+2.8s catalog refresh queued 1, running 2
+t+2.9s catalog row cached كرتون read 31ms paint 22ms
+t+2.9s catalog refresh queued 2, running 2
+t+2.9s catalog row cached مدبلج read 34ms paint 21ms
+t+2.9s catalog refresh queued 3, running 2
+t+3.3s webview stall 661ms (during catalog refresh)
+t+6.4s fetch slow 200 3513ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+6.5s fetch slow 200 3560ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies
+t+6.6s fetch slow 200 3996ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+6.8s catalog refreshed in 4079ms (أحدث الأفلام)
+t+7.1s catalog refreshed in 4336ms (أجنبي)
+t+7.4s catalog refreshed in 4565ms (عربي)
+t+7.6s catalog refreshed in 4749ms (كرتون)
+t+7.7s nav probe: ready=complete elements=58 href=https://cimafu.live/home/?v=205 webview=library
+t+7.9s catalog refreshed in 5003ms (مدبلج)
+t+7.9s catalog cached pass done: rows=5 cards=90
+t+8.1s update: check start https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+8.1s updater: checking https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+8.7s updater: found SalwaMovies-7.5.apk (V7.5) (7.5)
+t+8.7s updater: none newer
+t+8.7s update: none newer (205)
+t+10.4s warm skipped (series)
+t+13.5s catalog row cached أحدث المسلسلات read 34ms paint 38ms
+t+13.5s catalog from cache 75ms since section shown (app +10999ms, أحدث المسلسلات, age 228s)
+t+13.5s catalog refresh queued 0, running 1
+t+13.6s catalog row cached مصري read 28ms paint 27ms
+t+13.6s catalog refresh queued 0, running 2
+t+13.6s catalog row cached تركي read 30ms paint 19ms
+t+13.6s catalog refresh queued 1, running 2
+t+13.7s catalog row cached مسلسلات read 28ms paint 27ms
+t+13.7s catalog refresh queued 2, running 2
+t+13.8s catalog row cached مدبلج read 26ms paint 26ms
+t+13.8s catalog refresh queued 3, running 2
+t+14.5s catalog refreshed in 988ms (أحدث المسلسلات)
+t+15.1s catalog refreshed in 1526ms (مصري)
+t+15.4s webview stall 481ms (during catalog refresh)
+t+15.4s webview stall 482ms (during catalog refresh)
+t+15.6s catalog refreshed in 1939ms (تركي)
+t+16.3s catalog refreshed in 2579ms (مسلسلات)
+t+16.5s catalog refreshed in 2738ms (مدبلج)
+t+16.5s catalog cached pass done: rows=5 cards=53
+t+17.6s resolve: settled 14958ms (dialog closed, the attempt continues)
+t+19.0s warm skipped (films)
+t+20.6s resolve: start https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+20.6s play press: opening the player stage before anything else
+t+20.6s player state: IDLE -> LOADING
+t+20.6s resolve: source start https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe with a 15000ms stage budget
+t+20.6s play: prefetch miss https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+20.6s resolve: settled 48ms (dialog closed, the attempt continues)
+t+21.6s resolve: page fetched in 1081ms https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+21.7s resolve: 200 97308 bytes in 1081ms, total 1083ms https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+21.7s resolve: extraction started https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+21.7s resolve: parsed 0 servers, 0 dropped by filter
+t+22.0s resolve: parsed 11 servers from the play page, 0 dropped by filter
+t+22.0s resolve: timings fetch+parse 1391ms, total 1392ms, servers 11
+t+22.0s resolve: 11 servers, first is an embed page, at 1393ms
+t+22.8s pre-extract: no media in 1vid.xyz (795ms)
+t+23.1s pre-extract: no media in vk.ru (1094ms)
+t+23.2s pre-extracted https://st.okcdn.ru/static/MegaPlayer/10-10-15/vp.swf&quot;,&quot;url11&quot;:&quot;https://st.okcdn.ru/static/MegaPlayer/10-10-15/vp11.swf&quot;,&quot;html5url&quot;:&quot;//st.okcdn.ru/static/MegaPlayer/1...
+t+23.2s pre-extract: 3 in parallel, done in 1287ms
+t+23.3s servers: 11 queued, native player tries each until one plays, at 2683ms
+t+23.3s list received 11
+t+23.3s play press joined the attempt that the stage opened
+t+23.3s players live=0 on entry to play (state LOADING)
+t+23.3s content open #1: play 6505 chars of sources
+t+23.3s stall watchdog armed (12000ms of silence)
+t+23.3s servers: 11 offered, 0 dropped, 0 queued
+t+23.3s scan start with 11 servers (queued 11)
+t+23.3s player state: LOADING -> SCANNING_SERVERS
+t+23.3s scan: 0 of 11 next https://1vid.xyz/embed-rgez1ss1uzty.html
+t+23.3s webview open: probe live=2
+t+23.3s scan probe start: 1 1vid.xyz
+t+23.4s req 1vid.xyz/embed-rgez1ss1uzty.html
+t+23.4s webview open: probe live=3
+t+23.4s scan probe start: 2 vk.ru
+t+23.4s req vk.ru/video_ext.php
+t+23.4s nav state capture raw="{\"depth\":1,\"frames\":\"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films\",\"href\":\"https://cimafu.live/home/library.html?route=home&type=films\",\"title\":\"\",\"y...
+t+23.4s library state captured section=home depth=1 elements=53 frames=0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films page=https://cimafu.live/home/library.html?route=home&type=films card=episode=1...
+t+23.9s req static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092
+t+24.1s req mz.fuddledsospiro.com/rqgBuY18uM3/126081
+t+24.3s req ssl.p.jwpcdn.com/player/v/8.26.0/translations/ar.json
+t+24.8s challenge host mycima.house
+t+24.8s challenge page mycima.house https://mycima.house/filtering/?keywords=%D8%A8%D9%8A%D8%AA%20%D8%A8%D8%A7%D8%A8%D8%A7%202
+t+25.5s req sdk-api.apptracer.ru/api/crash/trackSession
+t+26.1s webview stall 1186ms (during catalog refresh)
+t+27.0s req login.vk.ru/
+t+27.0s webview stall 592ms (during catalog refresh)
+t+27.0s probe manifest https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=4cy71g1a4T71sGUgSjGVsK7Ffwyd20tXyJS7ONiw-8E&s=1797375077&e=7200&f=95694&srv=ser...
+t+27.0s webview destroyed: probe live=2
+t+27.0s webview destroyed: probe live=1
+t+27.1s native hls: 1 playlist(s)
+t+27.1s stream request headers: referer=set origin=set ua=browser cookie=none
+t+28.8s playing https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=4cy71g1a4T71sGUgSjGVsK7Ffwyd20tXyJS7ONiw-8E&s=1797375077&e=7200&f=95694&srv=serve...
+t+28.8s native request: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online referer=none cookie=none ua=browser
+t+29.2s log upload: no salwa-logs repo (404 Not Found), trying an existing repo
+t+29.5s log upload: cannot create repo (403 Resource not accessible by personal access token)
+t+30.0s log upload: using existing repo ahmedmahdy223310-source/salwa-movies-install
+t+31.3s log upload failed: 422 Invalid request.
+
+"sha" wasn't supplied. (logs/latest.txt)
+t+31.6s resume: start from 0
+t+31.6s native playing 720p 1222607 https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=4cy71g1a4T71sGUgSjGVsK7Ffwyd20tXyJS7ONiw-8E&s=1797375077&e=72...
+t+33.5s player state: SCANNING_SERVERS -> PLAYING
+t+33.5s views at first frame: [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+33.5s cancel ignored: frame already delivered (slow first frame)
+t+33.5s stage: first frame, loader hidden at 12922ms
+t+33.5s first frame gap: 1873ms after native start
+t+39.2s back from player
+t+39.2s player teardown: back live=1 state=PLAYING [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+39.2s webviews live=1 on exit [library]
+t+39.2s player state: PLAYING -> CLOSING
+t+39.3s release (teardown): players live=0 surface=none focus=held
+t+39.3s players live=0 after release (teardown) focus=free surface=none
+t+39.3s player teardown: everything cleared
+t+39.3s player views after exit: 0 state=IDLE
+t+39.3s webviews live=1 after destroy [library]
+t+39.3s play session cleared (back): candidates=11 source=#0 last-url=cleared
+t+39.3s players created=1 released=1
+t+39.3s library reset on exit
+t+39.3s library recreate start
+t+39.4s webview open: library live=2
+t+40.0s library swap start
+t+40.0s library restored section=home card=episode=1 y=0
+t+40.0s library swap done 4ms
+t+40.1s catalog row cached أحدث الأفلام read 32ms paint 33ms
+t+40.1s catalog from cache 69ms since section shown (app +73ms, أحدث الأفلام, age 33s)
+t+40.1s library first row 732ms
+t+40.1s catalog refresh queued 0, running 1
+t+40.1s library destroy start
+t+40.1s webview destroyed: library live=1
+t+40.1s library destroy done
+t+40.1s catalog row cached أجنبي read 36ms paint 27ms
+t+40.1s catalog refresh queued 0, running 2
+t+40.2s catalog row cached عربي read 33ms paint 22ms
+t+40.2s catalog refresh queued 1, running 2
+t+40.2s catalog row cached كرتون read 32ms paint 26ms
+t+40.2s catalog refresh queued 2, running 2
+t+40.3s catalog row cached مدبلج read 28ms paint 21ms
+t+40.3s catalog refresh queued 3, running 2
+t+40.7s webview stall 595ms (during catalog refresh)
