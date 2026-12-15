@@ -1,6 +1,6 @@
 Salwa Movies Android 8.3
 device: FORMOVIE C045RGN / Android 14
-uploaded: 2026-12-16 02:11:32
+uploaded: 2026-12-16 02:11:44
 ----
 ---- nav capture (full) ----
 {"depth":1,"frames":"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films","href":"https://cimafu.live/home/library.html?route=home&type=films","title":"","y":0,"elements":431,"ready":"complete","tag":"BUTTON","id":"","cls":"","text":"فيلم Other Mommy 2026 مترجم كامل HDباقي 93 د","anchor":"https://wyn.ahwaktv.net/watch.php?vid=80E5477e4","data":"target=https://wyn.ahwaktv.net/watch.php?vid=80E5477e4","pcls":"home-strip","nav":"{\"section\":\"\",\"card\":\"https://wyn.ahwaktv.net/watch.php?vid=80E5477e4\",\"y\":0}"}
@@ -122,3 +122,19 @@ t+26.3s views at first frame: [stage=true playback=false wecima=false stream=fal
 t+26.3s cancel ignored: frame already delivered (slow first frame)
 t+26.3s stage: first frame, loader hidden at 12140ms
 t+26.3s first frame gap: 1533ms after native start
+t+45.5s log upload: no salwa-logs repo (404 Not Found), trying an existing repo
+t+46.0s log upload: cannot create repo (403 Resource not accessible by personal access token)
+t+46.8s log upload: using existing repo ahmedmahdy223310-source/salwa-movies-install
+t+49.1s log upload: ok (periodic 9017)
+t+54.3s back from player
+t+54.3s player teardown: back live=1 state=PLAYING [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+54.3s webviews live=1 on exit [library]
+t+54.3s player state: PLAYING -> CLOSING
+t+54.4s release (teardown): players live=0 surface=none focus=held
+t+54.4s players live=0 after release (teardown) focus=free surface=none
+t+54.4s player teardown: everything cleared
+t+54.4s player views after exit: 0 state=IDLE
+t+54.4s webviews live=1 after destroy [library]
+t+54.4s play session cleared (back): candidates=12 source=#0 last-url=cleared
+t+54.4s players created=1 released=1
+t+54.5s library silence: media=0 paused=0 playing=0 refused=0 (back)
