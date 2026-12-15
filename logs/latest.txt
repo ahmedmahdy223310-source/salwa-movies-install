@@ -1,9 +1,9 @@
 Salwa Movies Android 8.3
 device: FORMOVIE C045RGN / Android 14
-uploaded: 2026-12-16 02:09:24
+uploaded: 2026-12-16 02:09:33
 ----
 ---- nav capture (full) ----
-{"depth":1,"frames":"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films","href":"https://cimafu.live/home/library.html?route=home&type=films","title":"","y":0,"elements":53,"ready":"complete","tag":"BUTTON","id":"","cls":"","text":"الحلقة 1","anchor":"https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe","data":"episode=1","pcls":"episode-list","nav":"{\"section\":\"\",\"card\":\"https://wyn.ahwaktv.net/watch.php?vid=1e7221f82\",\"y\":0}"}
+{"depth":1,"frames":"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films","href":"https://cimafu.live/home/library.html?route=home&type=films","title":"","y":0,"elements":53,"ready":"complete","tag":"BUTTON","id":"","cls":"","text":"الحلقة 2","anchor":"https://wyn.ahwaktv.net/watch.php?vid=Df1b6dce7","data":"episode=2","pcls":"episode-list","nav":"{\"section\":\"\",\"card\":\"https://wyn.ahwaktv.net/watch.php?vid=1e7221f82\",\"y\":0}"}
 ---- end nav capture ----
 === Salwa Movies 8.3 (213) | FORMOVIE C045RGN | Android 14 | session start 2026-12-16 02:08:30 ===
 t+0.0s update: check scheduled in 8s
@@ -135,3 +135,57 @@ t+52.3s webviews live=1 after destroy [library]
 t+52.3s play session cleared (back): candidates=11 source=#0 last-url=cleared
 t+52.3s players created=1 released=1
 t+52.3s library silence: media=0 paused=0 playing=0 refused=0 (back)
+t+53.5s log upload start (exit) bytes=9750
+t+54.2s log upload: no salwa-logs repo (404 Not Found), trying an existing repo
+t+54.6s log upload: cannot create repo (403 Resource not accessible by personal access token)
+t+55.1s log upload: using existing repo ahmedmahdy223310-source/salwa-movies-install
+t+56.5s resolve: start https://wyn.ahwaktv.net/watch.php?vid=Df1b6dce7
+t+56.5s play press: opening the player stage before anything else
+t+56.6s player state: IDLE -> LOADING
+t+56.6s resolve: source start https://wyn.ahwaktv.net/watch.php?vid=Df1b6dce7 with a 15000ms stage budget
+t+56.6s play: prefetch miss https://wyn.ahwaktv.net/watch.php?vid=Df1b6dce7
+t+56.6s resolve: settled 55ms (dialog closed, the attempt continues)
+t+57.2s resolve: page fetched in 685ms https://wyn.ahwaktv.net/watch.php?vid=Df1b6dce7
+t+57.2s resolve: 200 97499 bytes in 686ms, total 687ms https://wyn.ahwaktv.net/watch.php?vid=Df1b6dce7
+t+57.2s resolve: extraction started https://wyn.ahwaktv.net/watch.php?vid=Df1b6dce7
+t+57.2s resolve: parsed 0 servers, 0 dropped by filter
+t+57.5s resolve: parsed 11 servers from the play page, 0 dropped by filter
+t+57.5s resolve: timings fetch+parse 978ms, total 979ms, servers 11
+t+57.5s resolve: 11 servers, first is an embed page, at 979ms
+t+58.1s pre-extract: no media in vk.ru (625ms)
+t+58.2s pre-extract: no media in 1vid.xyz (631ms)
+t+58.2s pre-extracted https://st.okcdn.ru/static/MegaPlayer/10-10-15/vp.swf&quot;,&quot;url11&quot;:&quot;https://st.okcdn.ru/static/MegaPlayer/10-10-15/vp11.swf&quot;,&quot;html5url&quot;:&quot;//st.okcdn.ru/static/MegaPlayer/1...
+t+58.2s pre-extract: 3 in parallel, done in 725ms
+t+58.2s servers: 11 queued, native player tries each until one plays, at 1705ms
+t+58.3s list received 11
+t+58.3s play press joined the attempt that the stage opened
+t+58.3s players live=0 on entry to play (state LOADING)
+t+58.3s nav capture target webview=library hash=34125056 attached=yes url=about:blank
+t+58.3s content open #2: play 6502 chars of sources
+t+58.3s stall watchdog armed (12000ms of silence)
+t+58.3s servers: 11 offered, 0 dropped, 0 queued
+t+58.3s scan start with 11 servers (queued 11)
+t+58.3s player state: LOADING -> SCANNING_SERVERS
+t+58.3s scan: 0 of 11 next https://1vid.xyz/embed-4uf5du1o18os.html
+t+58.3s webview open: probe live=2
+t+58.3s scan probe start: 1 1vid.xyz
+t+58.3s req 1vid.xyz/embed-4uf5du1o18os.html
+t+58.3s webview open: probe live=3
+t+58.3s scan probe start: 2 vk.ru
+t+58.4s req vk.ru/video_ext.php
+t+58.4s nav state capture raw="{\"depth\":1,\"frames\":\"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films\",\"href\":\"https://cimafu.live/home/library.html?route=home&type=films\",\"title\":\"\",\"y...
+t+58.4s nav page state: {"section":"","card":"https://wyn.ahwaktv.net/watch.php?vid=1e7221f82","y":0}
+t+58.4s library state captured section=home depth=1 elements=53 frames=0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films page=https://cimafu.live/home/library.html?route=home&type=films card=https://w...
+t+58.6s req static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092
+t+58.8s req mz.fuddledsospiro.com/rqgBuY18uM3/126081
+t+59.0s req ssl.p.jwpcdn.com/player/v/8.26.0/translations/ar.json
+t+59.6s challenge page mycima.house https://mycima.house/filtering/?keywords=%D8%A8%D9%8A%D8%AA%20%D8%A8%D8%A7%D8%A8%D8%A7%202
+t+59.6s log upload: ok logs/20261216-020925-v213.txt 9750
+t+59.6s req sdk-api.apptracer.ru/api/crash/trackSession
+t+60.0s probe manifest https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/4uf5du1o18os_n/master.m3u8?t=ekwgVPuXTqhtFqHpf7-yKyTmZMNK2eM5lA0Rwx9rpWI&s=1797376168&e=7200&f=95695&srv=ser...
+t+60.0s stream request headers: referer=set origin=set ua=browser cookie=none
+t+60.1s webview destroyed: probe live=2
+t+60.1s webview destroyed: probe live=1
+t+60.1s native hls: 1 playlist(s)
+t+62.2s playing https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/4uf5du1o18os_n/index-v1-a1.m3u8?t=ekwgVPuXTqhtFqHpf7-yKyTmZMNK2eM5lA0Rwx9rpWI&s=1797376168&e=7200&f=95695&srv=serve...
+t+62.2s native request: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online referer=none cookie=none ua=browser
