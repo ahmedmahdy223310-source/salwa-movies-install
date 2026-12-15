@@ -1,6 +1,6 @@
 Salwa Movies Android 8.0
 device: FORMOVIE C045RGN / Android 14
-uploaded: 2026-12-16 02:01:53
+uploaded: 2026-12-16 02:02:04
 ----
 ---- nav capture (full) ----
 {"depth":1,"frames":"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films","href":"https://cimafu.live/home/library.html?route=home&type=films","title":"","y":0,"elements":53,"ready":"complete","tag":"BUTTON","id":"","cls":"","text":"الحلقة 1","anchor":"https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe","data":"episode=1","pcls":"episode-list","nav":"{\"section\":\"\",\"card\":\"https://wyn.ahwaktv.net/watch.php?vid=1e7221f82\",\"y\":0}"}
@@ -115,3 +115,49 @@ t+28.6s manifest accepted while SCANNING_SERVERS: moving to LOADING
 t+28.6s player state: SCANNING_SERVERS -> LOADING
 t+28.6s first-frame budget armed (15000ms) for source #1
 t+28.6s probe (budget armed #1): no page to probe
+t+29.2s playing https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=x6GYJgqXTttRv5HAJKzN6JBKV4ZX9oE3wgstvP-p52c&s=1797375707&e=7200&f=95694&srv=serve...
+t+29.2s log upload: no salwa-logs repo (404 Not Found), trying an existing repo
+t+29.2s native request: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online referer=none cookie=none ua=browser
+t+29.4s log upload: cannot create repo (403 Resource not accessible by personal access token)
+t+29.9s log upload: using existing repo ahmedmahdy223310-source/salwa-movies-install
+t+31.4s log upload: ok (periodic 8134)
+t+31.9s resume: start from 0
+t+32.0s native playing 720p 1222607 https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=x6GYJgqXTttRv5HAJKzN6JBKV4ZX9oE3wgstvP-p52c&s=1797375707&e=72...
+t+33.8s player state: LOADING -> PLAYING
+t+33.8s views at first frame: [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+33.9s cancel ignored: frame already delivered (slow first frame)
+t+33.9s stage: first frame, loader hidden at 12031ms
+t+33.9s first frame gap: 1896ms after native start
+t+38.5s back from player
+t+38.5s player teardown: back live=1 state=PLAYING [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+38.5s webviews live=1 on exit [library]
+t+38.5s player state: PLAYING -> CLOSING
+t+38.6s release (teardown): players live=0 surface=none focus=held
+t+38.7s players live=0 after release (teardown) focus=free surface=none
+t+38.7s player teardown: everything cleared
+t+38.7s player views after exit: 0 state=IDLE
+t+38.7s webviews live=1 after destroy [library]
+t+38.7s play session cleared (back): candidates=11 source=#0 last-url=cleared
+t+38.7s players created=1 released=1
+t+38.7s library reset on exit
+t+38.7s library recreate start
+t+38.7s library state kept from play time (card set, not overwritten at exit)
+t+38.7s webview open: library live=2
+t+39.3s library swap start
+t+39.3s library restored section=home page-section=home/films card=https://wyn.ahwaktv.net/watch.php?vid=1e7221f82 capturedAt=t+23.9s age=15s source=memory y=0
+t+39.3s library swap done 11ms
+t+39.3s library destroy start
+t+39.3s webview destroyed: library live=1
+t+39.3s library destroy done
+t+39.4s catalog row cached أحدث الأفلام read 39ms paint 55ms
+t+39.4s catalog from cache 99ms since section shown (app +102ms, أحدث الأفلام, age 31s)
+t+39.4s library first row 734ms
+t+39.4s catalog refresh queued 0, running 1
+t+39.4s catalog row cached أجنبي read 32ms paint 15ms
+t+39.4s catalog refresh queued 0, running 2
+t+39.5s catalog row cached عربي read 33ms paint 22ms
+t+39.5s catalog refresh queued 1, running 2
+t+39.6s catalog row cached كرتون read 29ms paint 25ms
+t+39.6s catalog refresh queued 2, running 2
+t+39.6s catalog row cached مدبلج read 34ms paint 16ms
+t+39.6s catalog refresh queued 3, running 2
