@@ -1,0 +1,209 @@
+Salwa Movies Android 7.3
+device: FORMOVIE C045RGN / Android 14
+uploaded: 2026-12-16 01:47:54
+----
+=== Salwa Movies 7.3 (203) | FORMOVIE C045RGN | Android 14 | session start 2026-12-16 01:47:06 ===
+t+0.0s log upload: token set
+t+0.7s webview open: library live=1
+t+0.8s lifecycle: onResume state=IDLE
+t+2.7s catalog row cached أحدث الأفلام read 33ms paint 44ms
+t+2.7s catalog from cache 88ms since section shown (app +103ms, أحدث الأفلام, age 35s)
+t+2.7s catalog refresh queued 0, running 1
+t+2.7s catalog row cached أجنبي read 36ms paint 18ms
+t+2.7s catalog refresh queued 0, running 2
+t+2.8s catalog row cached عربي read 35ms paint 32ms
+t+2.8s catalog refresh queued 1, running 2
+t+2.8s catalog row cached كرتون read 34ms paint 19ms
+t+2.8s catalog refresh queued 2, running 2
+t+2.9s catalog row cached مدبلج read 33ms paint 24ms
+t+2.9s catalog refresh queued 3, running 2
+t+3.4s webview stall 675ms (during catalog refresh)
+t+6.4s fetch slow 200 3506ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies
+t+6.4s fetch slow 200 3510ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+6.7s fetch slow 200 4106ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+6.9s catalog refreshed in 4173ms (أجنبي)
+t+7.2s catalog refreshed in 4540ms (أحدث الأفلام)
+t+7.6s catalog refreshed in 4794ms (عربي)
+t+7.7s nav probe: ready=complete elements=58 href=https://cimafu.live/home/?v=203 webview=library
+t+7.9s catalog refreshed in 5001ms (كرتون)
+t+8.1s catalog refreshed in 5186ms (مدبلج)
+t+8.1s catalog cached pass done: rows=5 cards=90
+t+10.6s warm skipped (series)
+t+13.0s catalog row cached أحدث المسلسلات read 33ms paint 39ms
+t+13.0s catalog from cache 76ms since section shown (app +10496ms, أحدث المسلسلات, age 221s)
+t+13.0s catalog refresh queued 0, running 1
+t+13.1s catalog row cached مصري read 29ms paint 32ms
+t+13.1s catalog refresh queued 0, running 2
+t+13.2s catalog row cached تركي read 30ms paint 22ms
+t+13.2s catalog refresh queued 1, running 2
+t+13.2s catalog row cached مسلسلات read 28ms paint 27ms
+t+13.2s catalog refresh queued 2, running 2
+t+13.3s catalog row cached مدبلج read 28ms paint 25ms
+t+13.3s catalog refresh queued 3, running 2
+t+14.8s catalog refreshed in 1739ms (أحدث المسلسلات)
+t+15.1s catalog refreshed in 2014ms (مصري)
+t+15.4s catalog refreshed in 2283ms (تركي)
+t+15.8s catalog refreshed in 2613ms (مسلسلات)
+t+16.2s catalog refreshed in 2940ms (مدبلج)
+t+16.2s catalog cached pass done: rows=5 cards=53
+t+17.5s resolve: settled 14769ms (dialog closed, the attempt continues)
+t+18.7s warm skipped (films)
+t+19.4s resolve: start https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+19.4s play press: opening the player stage before anything else
+t+19.5s player state: IDLE -> LOADING
+t+19.5s resolve: source start https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe with a 15000ms stage budget
+t+19.5s play: prefetch miss https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+19.5s resolve: settled 67ms (dialog closed, the attempt continues)
+t+20.4s resolve: page fetched in 1017ms https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+20.4s resolve: 200 97308 bytes in 1017ms, total 1018ms https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+20.4s resolve: extraction started https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe
+t+20.4s resolve: parsed 0 servers, 0 dropped by filter
+t+20.7s resolve: parsed 11 servers from the play page, 0 dropped by filter
+t+20.7s resolve: timings fetch+parse 1299ms, total 1299ms, servers 11
+t+20.7s resolve: 11 servers, first is an embed page, at 1301ms
+t+21.4s pre-extract: no media in 1vid.xyz (744ms)
+t+21.8s pre-extract: no media in vk.ru (1117ms)
+t+21.8s pre-extracted https://st.okcdn.ru/static/MegaPlayer/10-10-15/vp.swf&quot;,&quot;url11&quot;:&quot;https://st.okcdn.ru/static/MegaPlayer/10-10-15/vp11.swf&quot;,&quot;html5url&quot;:&quot;//st.okcdn.ru/static/MegaPlayer/1...
+t+21.8s pre-extract: 3 in parallel, done in 1149ms
+t+21.8s servers: 11 queued, native player tries each until one plays, at 2456ms
+t+21.9s list received 11
+t+21.9s play press joined the attempt that the stage opened
+t+21.9s players live=0 on entry to play (state LOADING)
+t+21.9s content open #1: play 6505 chars of sources
+t+21.9s stall watchdog armed (12000ms of silence)
+t+21.9s servers: 11 offered, 0 dropped, 0 queued
+t+21.9s scan start with 11 servers (queued 11)
+t+21.9s player state: LOADING -> SCANNING_SERVERS
+t+21.9s scan: 0 of 11 next https://1vid.xyz/embed-rgez1ss1uzty.html
+t+21.9s webview open: probe live=2
+t+21.9s scan probe start: 1 1vid.xyz
+t+22.0s req 1vid.xyz/embed-rgez1ss1uzty.html
+t+22.0s webview open: probe live=3
+t+22.0s scan probe start: 2 vk.ru
+t+22.0s req vk.ru/video_ext.php
+t+22.1s nav state capture raw="{\"href\":\"https://cimafu.live/home/?v=203\",\"title\":\"Salwa Movies\",\"y\":0,\"tag\":\"IFRAME\",\"id\":\"\",\"cls\":\"\",\"text\":\"\",\"anchor\":\"\",\"data\":\"\",\"pcls\":\"\"}" webview=libr...
+t+22.1s library state captured section=home page=https://cimafu.live/home/?v=203 card=none text=none y=0
+t+22.5s req static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092
+t+22.8s req mz.fuddledsospiro.com/rqgBuY18uM3/126081
+t+23.0s req ssl.p.jwpcdn.com/player/v/8.26.0/translations/ar.json
+t+23.4s challenge host mycima.house
+t+23.4s challenge page mycima.house https://mycima.house/filtering/?keywords=%D8%A8%D9%8A%D8%AA%20%D8%A8%D8%A7%D8%A8%D8%A7%202
+t+24.7s req sdk-api.apptracer.ru/api/crash/trackSession
+t+25.3s webview stall 1524ms (during catalog refresh)
+t+25.3s probe manifest https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=95694&srv=ser...
+t+25.4s webview destroyed: probe live=2
+t+25.4s webview destroyed: probe live=1
+t+25.4s native hls: 1 playlist(s)
+t+25.4s stream request headers: referer=set origin=set ua=browser cookie=none
+t+27.1s variant: none in master, using it as is https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=17973748...
+t+27.1s playing https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=95694&srv=server23v9...
+t+27.1s native request: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online referer=none cookie=none ua=browser
+t+27.4s log upload: no salwa-logs repo (404 Not Found), trying an existing repo
+t+27.7s log upload: cannot create repo (403 Resource not accessible by personal access token)
+t+28.1s log upload: using existing repo ahmedmahdy223310-source/salwa-movies-install
+t+29.3s log upload failed: 422 Invalid request.
+
+"sha" wasn't supplied. (logs/latest.txt)
+t+33.4s first-frame handler entered: state=SCANNING_SERVERS views=1 frameLogged=false servers=11 hlsUrls=1
+t+33.4s no first frame after 8s, trying another server
+t+33.4s probe (cancelling source #0 (no first frame 8s)): no page to probe
+t+33.4s switch entry (no first frame 8s): state=SCANNING_SERVERS source #0 ran 0ms views=1 servers=11 tried=0 film=unknown
+t+33.4s switch 1/6 starting (no first frame 8s) state=SCANNING_SERVERS views=1
+t+33.4s content open #2: auto switch: no first frame 8s
+t+33.4s source cancelled (no first frame 8s), trying the next source
+t+33.4s auto switch (no first frame 8s): vk.ru from 0ms
+t+33.4s server switch: from 1 to 2 of 11
+t+33.4s server switch: stage kept, preparing vk.ru
+t+33.4s prepare start: vk.ru (2/11)
+t+33.4s webview open: stage-stream live=2
+t+33.4s prepare: loading the page for vk.ru
+t+33.4s first-frame budget armed (15000ms) for source #1
+t+33.4s probe (budget armed #1) on stream
+t+33.4s native error -38/0 https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=95694&srv...
+t+33.4s in-page playing ["https:\/\/proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online\/hls2\/02\/00019\/rgez1ss1uzty_n\/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=956...
+t+33.5s stream request headers: referer=set origin=set ua=browser cookie=none
+t+35.0s stream 200 application/vnd.apple.mpegurl https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374...
+t+35.0s candidate accepted: manifest proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+35.0s manifest accepted while SCANNING_SERVERS: moving to LOADING
+t+35.0s player state: SCANNING_SERVERS -> LOADING
+t+35.0s first-frame budget armed (15000ms) for source #2
+t+35.0s probe (budget armed #2) on stream
+t+35.0s stream request headers: referer=set origin=set ua=browser cookie=none
+t+35.3s jwplayer setup absent: 0 sources vk.ru
+t+35.3s stream 200 application/vnd.apple.mpegurl https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374...
+t+35.3s candidate already accepted, ignoring duplicate: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+35.6s stream 200 application/vnd.apple.mpegurl https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=17...
+t+35.6s candidate accepted: manifest proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+35.6s first-frame budget armed (15000ms) for source #3
+t+35.6s probe (budget armed #3) on stream
+t+35.6s stream request headers: referer=set origin=set ua=browser cookie=none
+t+35.6s stream request headers: referer=set origin=set ua=browser cookie=none
+t+35.8s stream 200 application/octet-stream https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/encryption.key?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=179737484...
+t+35.8s key served to the player (not a candidate): proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+36.0s stream 200 video/mp2t https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/seg-1-v1-a1.ts?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=956...
+t+36.0s candidate accepted: segment video/mp2t proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+36.0s media accepted while LOADING: waiting for the first frame
+t+36.0s first-frame budget armed (15000ms) for source #4
+t+36.0s probe (budget armed #4) on stream
+t+38.9s stream request headers: referer=set origin=set ua=browser cookie=none
+t+39.3s stream 200 video/mp2t https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/seg-2-v1-a1.ts?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=956...
+t+39.3s candidate accepted: segment video/mp2t proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+39.3s media accepted while LOADING: waiting for the first frame
+t+39.3s first-frame budget armed (15000ms) for source #5
+t+39.3s probe (budget armed #5) on stream
+t+41.2s in-page playing https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=95694&srv=se...
+t+41.3s stream request headers: referer=set origin=set ua=browser cookie=none
+t+41.5s stream 200 video/mp2t https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/seg-3-v1-a1.ts?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=956...
+t+41.5s candidate accepted: segment video/mp2t proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+41.5s media accepted while LOADING: waiting for the first frame
+t+41.5s first-frame budget armed (15000ms) for source #6
+t+41.5s probe (budget armed #6) on stream
+t+42.5s stream request headers: referer=set origin=set ua=browser cookie=none
+t+42.7s stream 200 video/mp2t https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/seg-4-v1-a1.ts?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=956...
+t+42.7s candidate accepted: segment video/mp2t proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+42.7s media accepted while LOADING: waiting for the first frame
+t+42.8s first-frame budget armed (15000ms) for source #7
+t+42.8s probe (budget armed #7) on stream
+t+43.6s stream request headers: referer=set origin=set ua=browser cookie=none
+t+43.8s stream 200 video/mp2t https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/seg-5-v1-a1.ts?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=956...
+t+43.8s candidate accepted: segment video/mp2t proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+43.8s media accepted while LOADING: waiting for the first frame
+t+43.8s first-frame budget armed (15000ms) for source #8
+t+43.8s probe (budget armed #8) on stream
+t+45.0s stream request headers: referer=set origin=set ua=browser cookie=none
+t+45.8s stream 200 video/mp2t https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/seg-2-v1-a1.ts?t=1lYqXQdeZZxqHAnrYCp0Sd5I5O5bfKYLeRzTiGtHXok&s=1797374847&e=7200&f=956...
+t+45.8s candidate already accepted, ignoring duplicate: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+46.6s back from player
+t+46.6s player teardown: back live=2 state=LOADING [stage=false playback=false wecima=false stream=true video=false curtain=true osd=false]
+t+46.6s webviews live=2 on exit [library,stage-stream]
+t+46.7s player state: LOADING -> CLOSING
+t+46.7s webview destroyed: stage-stream live=1
+t+46.7s release (teardown): players live=0 surface=none focus=held
+t+46.7s players live=0 after release (teardown) focus=free surface=none
+t+46.7s player teardown: everything cleared
+t+46.7s player views after exit: 0 state=IDLE
+t+46.7s webviews live=1 after destroy [library]
+t+46.7s play session cleared (back): candidates=11 source=#1 last-url=cleared
+t+46.7s players created=1 released=1
+t+46.7s library reset on exit
+t+46.7s library recreate start
+t+46.7s webview open: library live=2
+t+47.0s ui stall 246ms (library recreate)
+t+47.7s library swap start
+t+47.7s library restored section=home card=none y=0
+t+47.7s library swap done 4ms
+t+47.7s library destroy start
+t+47.7s webview destroyed: library live=1
+t+47.7s library destroy done
+t+47.8s catalog row cached أحدث الأفلام read 49ms paint 32ms
+t+47.8s catalog from cache 87ms since section shown (app +91ms, أحدث الأفلام, age 41s)
+t+47.8s library first row 1066ms
+t+47.8s catalog refresh queued 0, running 1
+t+47.9s catalog row cached أجنبي read 37ms paint 21ms
+t+47.9s catalog refresh queued 0, running 2
+t+47.9s catalog row cached عربي read 32ms paint 20ms
+t+47.9s catalog refresh queued 1, running 2
+t+48.0s catalog row cached كرتون read 38ms paint 27ms
+t+48.0s catalog refresh queued 2, running 2
+t+48.0s catalog row cached مدبلج read 42ms paint 23ms
+t+48.0s catalog refresh queued 3, running 2
