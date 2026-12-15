@@ -1,6 +1,6 @@
 Salwa Movies Android 7.8
 device: FORMOVIE C045RGN / Android 14
-uploaded: 2026-12-16 01:58:04
+uploaded: 2026-12-16 01:58:22
 ----
 ---- nav capture (full) ----
 {"depth":1,"frames":"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films","href":"https://cimafu.live/home/library.html?route=home&type=films","title":"","y":0,"elements":53,"ready":"complete","tag":"BUTTON","id":"","cls":"","text":"الحلقة 1","anchor":"https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe","data":"episode=1","pcls":"episode-list","nav":"{\"section\":\"\",\"card\":\"https://wyn.ahwaktv.net/watch.php?vid=1e7221f82\",\"y\":0}"}
@@ -106,3 +106,54 @@ t+32.5s webview destroyed: probe live=2
 t+32.5s stream request headers: referer=set origin=set ua=browser cookie=none
 t+32.5s webview destroyed: probe live=1
 t+32.5s native hls: 1 playlist(s)
+t+36.0s log upload: no salwa-logs repo (404 Not Found), trying an existing repo
+t+36.1s playing https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=WdilEXasLJO0-03Vc0X5Bti77DF_ENijPBB2LSWe8y4&s=1797375478&e=7200&f=95694&srv=serve...
+t+36.1s native request: proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online referer=none cookie=none ua=browser
+t+36.3s log upload: cannot create repo (403 Resource not accessible by personal access token)
+t+36.6s stream 200 application/vnd.apple.mpegurl https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/master.m3u8?t=WdilEXasLJO0-03Vc0X5Bti77DF_ENijPBB2LSWe8y4&s=1797375...
+t+36.6s candidate accepted: manifest proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online
+t+36.6s manifest accepted while SCANNING_SERVERS: moving to LOADING
+t+36.6s player state: SCANNING_SERVERS -> LOADING
+t+36.6s first-frame budget armed (15000ms) for source #1
+t+36.6s probe (budget armed #1): no page to probe
+t+36.8s log upload: using existing repo ahmedmahdy223310-source/salwa-movies-install
+t+38.4s log upload: ok (periodic 7409)
+t+42.4s resume: start from 0
+t+42.4s native playing 720p 1222607 https://proxydwxro3640gfvbnssxdffdvwerwe432vxcvxcvbcx321scvx5cdsw1sfsd.1vid.online/hls2/02/00019/rgez1ss1uzty_n/index-v1-a1.m3u8?t=WdilEXasLJO0-03Vc0X5Bti77DF_ENijPBB2LSWe8y4&s=1797375478&e=72...
+t+44.3s player state: LOADING -> PLAYING
+t+44.3s views at first frame: [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+44.3s cancel ignored: frame already delivered (slow first frame)
+t+44.3s stage: first frame, loader hidden at 16159ms
+t+44.3s first frame gap: 1867ms after native start
+t+51.5s back from player
+t+51.5s player teardown: back live=1 state=PLAYING [stage=true playback=false wecima=false stream=false video=false curtain=false osd=false]
+t+51.5s webviews live=1 on exit [library]
+t+51.5s player state: PLAYING -> CLOSING
+t+51.7s release (teardown): players live=0 surface=none focus=held
+t+51.7s players live=0 after release (teardown) focus=free surface=none
+t+51.7s player teardown: everything cleared
+t+51.7s player views after exit: 0 state=IDLE
+t+51.7s webviews live=1 after destroy [library]
+t+51.7s play session cleared (back): candidates=11 source=#0 last-url=cleared
+t+51.7s players created=1 released=1
+t+51.7s library reset on exit
+t+51.7s library recreate start
+t+51.7s webview open: library live=2
+t+52.3s library swap start
+t+52.4s library restored section=home card=https://wyn.ahwaktv.net/watch.php?vid=Fed25c7fe y=0
+t+52.4s library swap done 10ms
+t+52.4s library destroy start
+t+52.4s webview destroyed: library live=1
+t+52.4s library destroy done
+t+52.4s catalog row cached أحدث الأفلام read 39ms paint 44ms
+t+52.4s catalog from cache 89ms since section shown (app +93ms, أحدث الأفلام, age 46s)
+t+52.4s library first row 749ms
+t+52.4s catalog refresh queued 0, running 1
+t+52.5s catalog row cached أجنبي read 37ms paint 23ms
+t+52.5s catalog refresh queued 0, running 2
+t+52.5s catalog row cached عربي read 30ms paint 30ms
+t+52.6s catalog refresh queued 1, running 2
+t+52.6s catalog row cached كرتون read 31ms paint 15ms
+t+52.6s catalog refresh queued 2, running 2
+t+52.6s catalog row cached مدبلج read 31ms paint 19ms
+t+52.6s catalog refresh queued 3, running 2
