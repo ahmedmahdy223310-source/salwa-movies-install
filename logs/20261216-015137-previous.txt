@@ -1,0 +1,31 @@
+=== Salwa Movies 7.3 (203) | FORMOVIE C045RGN | Android 14 | session start 2026-12-16 01:49:04 ===
+t+0.0s log upload: token set
+t+0.2s webview open: library live=1
+t+0.2s lifecycle: onResume state=IDLE
+t+0.9s catalog row cached أحدث الأفلام read 36ms paint 42ms
+t+0.9s catalog from cache 86ms since section shown (app +91ms, أحدث الأفلام, age 69s)
+t+0.9s catalog refresh queued 0, running 1
+t+1.0s catalog row cached أجنبي read 38ms paint 21ms
+t+1.0s catalog refresh queued 0, running 2
+t+1.0s catalog row cached عربي read 36ms paint 18ms
+t+1.0s catalog refresh queued 1, running 2
+t+1.1s catalog row cached كرتون read 32ms paint 29ms
+t+1.1s catalog refresh queued 2, running 2
+t+1.2s catalog row cached مدبلج read 33ms paint 17ms
+t+1.2s catalog refresh queued 3, running 2
+t+1.5s webview stall 539ms (during catalog refresh)
+t+1.6s nav probe: ready=complete elements=58 href=https://cimafu.live/home/?v=203 webview=library
+t+3.5s fetch slow 200 2708ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+3.5s fetch slow 200 2352ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies
+t+3.8s fetch slow 200 2660ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+3.8s catalog refreshed in 2830ms (أجنبي)
+t+4.0s catalog refreshed in 3089ms (أحدث الأفلام)
+t+4.3s catalog refreshed in 3234ms (عربي)
+t+4.4s catalog refreshed in 3327ms (كرتون)
+t+4.6s catalog refreshed in 3494ms (مدبلج)
+t+4.6s catalog cached pass done: rows=5 cards=90
+t+7.2s warm skipped (series)
+t+96.6s lifecycle: onPause finishing=false state=IDLE
+t+96.7s updater: checking https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+97.2s lifecycle: onStop finishing=false
+t+97.7s updater: found SalwaMovies-7.5.apk (V7.5) (7.5)
