@@ -1,0 +1,58 @@
+=== Salwa Movies 9.1 (221) | FORMOVIE C045RGN | Android 14 | session start 2026-12-16 05:05:50 ===
+t+0.0s update: check scheduled in 8s
+t+0.0s log upload: token set
+t+0.1s splash: shown (poster ok, video pending) layer=decor
+t+0.4s webview open: library live=1
+t+0.4s startup: t+0.4s splash shown (home)
+t+0.5s lifecycle: onResume state=IDLE
+t+0.7s splash: video prepareAsync texture=1920x1080
+t+0.8s update: check skipped (resume, last 257s ago)
+t+0.9s splash: video size 864x480
+t+0.9s splash: video prepared 8051ms
+t+0.9s splash: video started
+t+2.1s startup: bundle evaluating
+t+2.2s startup: home screen
+t+2.2s startup: t+2.2s library paint (ready)
+t+2.3s catalog row cached أحدث الأفلام read 52ms paint 91ms
+t+2.3s catalog from cache 159ms since section shown (app +173ms, أحدث الأفلام, age 235s)
+t+2.3s startup: t+2.3s catalog first row
+t+2.3s splash: app ready (catalog first row) holding=false
+t+2.3s catalog refresh queued 0, running 1
+t+2.5s catalog row cached أجنبي read 86ms paint 52ms
+t+2.5s catalog refresh queued 0, running 2
+t+2.6s catalog row cached عربي read 97ms paint 41ms
+t+2.6s catalog refresh queued 1, running 2
+t+2.7s catalog row cached كرتون read 62ms paint 35ms
+t+2.7s catalog refresh queued 2, running 2
+t+2.8s catalog row cached مدبلج read 79ms paint 38ms
+t+2.8s catalog refresh queued 3, running 2
+t+3.3s webview stall 968ms (during catalog refresh)
+t+3.5s startup: bundle evaluating
+t+3.6s startup: t+3.6s library onPageFinished
+t+3.6s nav probe: ready=complete elements=58 href=https://cimafu.live/home/?v=221 webview=library
+t+3.6s nav frame probe: depth=0 salwaNavState=missing salwaNavRestore=missing bundle=none ready=complete elements=58 webview=library
+t+5.1s splash: video size 864x480
+t+5.1s splash: poster fading out (rendering start)
+t+5.3s fetch slow 200 3109ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+5.3s fetch slow 200 2436ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies
+t+5.6s fetch slow 200 2737ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+5.7s catalog refreshed in 3257ms (أجنبي)
+t+6.4s catalog refreshed in 4102ms (أحدث الأفلام)
+t+6.6s catalog refreshed in 4041ms (عربي)
+t+7.1s catalog refreshed in 4381ms (كرتون)
+t+7.3s catalog refreshed in 4507ms (مدبلج)
+t+7.3s catalog cached pass done: rows=5 cards=90
+t+8.0s update: check skipped (start, last 264s ago)
+t+8.9s startup: bundle evaluating
+t+9.5s splash: dismissed (end (app already ready)) pos=8043ms after 9397ms
+t+9.8s warm skipped (series)
+t+22.3s update: check start (settings) https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+22.3s updater: checking https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+22.3s lifecycle: onPause finishing=false state=IDLE
+t+22.4s updater: checking https://api.github.com/repos/ahmedmahdy223310-source/salwa-movies-install/releases/tags/salwa-movies-latest
+t+23.0s lifecycle: onStop finishing=false
+t+24.0s updater: found SalwaMovies-224.apk (#224) (224)
+t+24.0s update: found SalwaMovies-224.apk (#224) (224)
+t+24.0s updater: found SalwaMovies-224.apk (#224) (224)
+t+26.9s update: downloaded SalwaMovies-224.apk (#224) 4787046
+t+27.0s update: prompt shown SalwaMovies-224.apk (#224)
