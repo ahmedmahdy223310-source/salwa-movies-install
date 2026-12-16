@@ -1,0 +1,58 @@
+Salwa Movies Android 1.1
+device: FORMOVIE C045RGN / Android 14
+uploaded: 2026-12-16 05:06:39
+----
+---- nav capture (full) ----
+{"depth":1,"frames":"0:about:blank | 1:https://cimafu.live/home/library.html?route=home&type=films","href":"https://cimafu.live/home/library.html?route=home&type=films","title":"","y":0,"elements":431,"ready":"complete","tag":"BUTTON","id":"","cls":"","text":"فيلم Other Mommy 2026 مترجم كامل HDباقي 93 د","anchor":"https://wyn.ahwaktv.net/watch.php?vid=80E5477e4","data":"target=https://wyn.ahwaktv.net/watch.php?vid=80E5477e4","pcls":"home-strip","nav":"{\"section\":\"\",\"card\":\"https://wyn.ahwaktv.net/watch.php?vid=80E5477e4\",\"y\":0}"}
+---- end nav capture ----
+=== Salwa Movies 1.1 (224) | FORMOVIE C045RGN | Android 14 | session start 2026-12-16 05:06:28 ===
+t+0.0s update: check scheduled in 8s
+t+0.0s log upload: token set
+t+0.1s splash: shown (poster ok, video pending) layer=decor
+t+1.1s webview open: library live=1
+t+1.2s lifecycle: onResume state=IDLE
+t+1.7s splash: video prepareAsync texture=1920x1080
+t+2.1s update: check skipped (resume, last 17s ago)
+t+2.1s splash: tick pos=0ms holding=false pageReady=false
+t+2.1s splash: video size 864x480
+t+2.1s splash: video prepared 8051ms
+t+2.1s splash: video started
+t+3.9s startup: bundle evaluating
+t+4.0s splash: video size 864x480
+t+4.0s splash: poster fading out (rendering start)
+t+4.2s startup: bundle evaluating
+t+4.2s splash: tick pos=1537ms holding=false pageReady=false
+t+4.2s startup: home screen
+t+4.2s startup: t+4.2s library paint (ready)
+t+4.3s catalog row cached أحدث الأفلام read 43ms paint 47ms
+t+4.3s catalog from cache 118ms since section shown (app +148ms, أحدث الأفلام, age 36s)
+t+4.3s startup: t+4.3s catalog first row
+t+4.3s splash: app ready (catalog first row) holding=false
+t+4.3s catalog refresh queued 0, running 1
+t+4.4s catalog row cached أجنبي read 40ms paint 26ms
+t+4.4s catalog refresh queued 0, running 2
+t+4.5s catalog row cached عربي read 59ms paint 45ms
+t+4.5s catalog refresh queued 1, running 2
+t+4.6s catalog row cached كرتون read 42ms paint 24ms
+t+4.6s catalog refresh queued 2, running 2
+t+4.6s catalog row cached مدبلج read 36ms paint 26ms
+t+4.6s catalog refresh queued 3, running 2
+t+5.2s webview stall 846ms (during catalog refresh)
+t+6.2s splash: tick pos=3578ms holding=false pageReady=true
+t+6.6s fetch slow 200 1971ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+6.7s fetch slow 200 2455ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies-2026
+t+6.7s fetch slow 200 2054ms (slot 0ms) https://wyn.ahwaktv.net/category.php?cat=english-movies
+t+6.9s catalog refreshed in 2532ms (أحدث الأفلام)
+t+7.4s webview stall 595ms (during catalog refresh)
+t+7.8s catalog refreshed in 3388ms (أجنبي)
+t+8.0s update: check skipped (start, last 23s ago)
+t+8.1s webview stall 433ms (during catalog refresh)
+t+8.3s splash: tick pos=5687ms holding=false pageReady=true
+t+8.4s catalog refreshed in 3855ms (عربي)
+t+9.6s webview stall 655ms (during catalog refresh)
+t+10.1s catalog refreshed in 5512ms (كرتون)
+t+10.4s splash: tick pos=7738ms holding=false pageReady=true
+t+10.5s catalog refreshed in 5895ms (مدبلج)
+t+10.5s catalog cached pass done: rows=5 cards=90
+t+10.7s splash: dismissed (end (app already ready)) pos=8043ms after 10622ms
+t+10.8s webview stall 950ms (during catalog refresh)
