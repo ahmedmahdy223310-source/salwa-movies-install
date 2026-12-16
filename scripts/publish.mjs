@@ -32,7 +32,9 @@ const VERSION_FILE = 'samsung-version.json';
 const PAGE = 'index.html';
 const RELEASE = {
   owner: 'ahmedmahdy223310-source',
-  repo: 'salwa-iptv-pro-download',
+  // التطبيق بيدوّر على release في salwa-movies-install الأول، وبعدين في salwa-iptv-pro-download.
+  // الإصدارات من 1.3 وطالع كلها في salwa-movies-install، فالسكربت بيقرا ويكتب هناك.
+  repo: 'salwa-movies-install',
   tag: 'salwa-movies-latest',
 };
 const MB = 1048576;
@@ -133,7 +135,15 @@ function pickApkAsset(release) {
   return apks[0];
 }
 
-const buildVersion = (n) => (n < 100 ? `0.${n}` : (n / 100).toFixed(2));
+// رقم الإصدار اللي بيتكتب على الصفحة: من اسم زي SalwaMovies-1.5.apk لو موجود،
+// وإلا من رقم البناء زي الأول (88 => 0.88).
+const buildVersion = (n, release) => {
+  const named = (release?.assets ?? [])
+    .map((asset) => (asset.name.match(/^SalwaMovies-(\d+\.\d+)\.apk$/) ?? [])[1])
+    .filter(Boolean);
+  if (named.length) return named.sort((a, b) => Number(b) - Number(a))[0];
+  return n < 100 ? `0.${n}` : (n / 100).toFixed(2);
+};
 
 async function androidInfo() {
   const size = statSync(join(ROOT, APK)).size;
@@ -157,7 +167,7 @@ async function androidInfo() {
     );
   }
   return {
-    version: buildVersion(top.n),
+    version: buildVersion(top.n, release),
     size,
     digest,
     updated,
